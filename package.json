@@ -1,0 +1,23 @@
+{
+  "name": "pine-backtest",
+  "displayName": "Sidechair: Run Pine backtest",
+  "description": "Backtest the open Pine Script file in your browser with one click.",
+  "version": "0.1.0",
+  "publisher": "sidechair",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/xozxro/sidechair-vscode" },
+  "homepage": "https://sidechair.trading/pine?ref=vscode",
+  "icon": "images/icon.png",
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Other"],
+  "keywords": ["pine script", "pinescript", "pine", "backtest", "tradingview", "strategy", "trading"],
+  "activationEvents": ["onStartupFinished"],
+  "main": "./extension.js",
+  "contributes": {
+    "languages": [{ "id": "pinescript", "aliases": ["Pine Script"], "extensions": [".pine", ".pinescript"] }],
+    "commands": [{ "command": "sidechair.runBacktest", "title": "Sidechair: Run Pine backtest", "icon": "$(play)" }],
+    "menus": {
+      "editor/title": [{ "command": "sidechair.runBacktest", "when": "resourceExtname == .pine || resourceExtname == .pinescript", "group": "navigation" }]
+    }
+  }
+}
