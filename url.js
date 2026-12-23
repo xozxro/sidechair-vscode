@@ -1,5 +1,5 @@
 const BASE = "https://sidechair.trading/pine"
-const MAX_BYTES = 16 * 1024
+const MAX_BYTES = 10 * 1024
 
 /** The editor link carrying a script as base64url; null when the script is empty or past the link's size cap. */
 function backtestUrl(source) {

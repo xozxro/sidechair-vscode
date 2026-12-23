@@ -9,7 +9,7 @@ Your script opens in the browser editor, compiled and ready on SPY daily.
 
 - Status bar button, editor title button, or **Sidechair: Run Pine backtest** in the command palette.
 - Works with any Pine Script highlighter you've already got.
-- Scripts up to 16 KB.
+- Pine v5 and v6 scripts, up to 10 KB.
 
 ## What gets sent
 

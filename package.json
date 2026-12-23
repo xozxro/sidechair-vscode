@@ -2,7 +2,7 @@
   "name": "pine-backtest",
   "displayName": "Sidechair: Run Pine backtest",
   "description": "Backtest the open Pine Script file in your browser with one click.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "sidechair",
   "license": "MIT",
   "repository": { "type": "git", "url": "https://github.com/xozxro/sidechair-vscode" },

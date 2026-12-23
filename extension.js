@@ -18,7 +18,7 @@ async function runBacktest() {
   const doc = vscode.window.activeTextEditor?.document
   if (!doc) return vscode.window.showInformationMessage("Open a Pine Script file first.")
   const url = backtestUrl(doc.getText())
-  if (!url) return vscode.window.showWarningMessage("This file is empty or over 16 KB, so it can't go in a link.")
+  if (!url) return vscode.window.showWarningMessage("This file is empty or over 10 KB, so it can't go in a link.")
   return open(url)
 }
 
